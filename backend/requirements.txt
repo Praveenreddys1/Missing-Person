@@ -1,0 +1,5 @@
+Flask
+Flask-SQLAlchemy
+Flask-Cors
+firebase-admin
+xhtml2pdf
